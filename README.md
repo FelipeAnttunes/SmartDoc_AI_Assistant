@@ -77,6 +77,7 @@ SmartDoc_AI_Assistant/
 ├── requirements.txt
 ├── README.md
 ├── .env
+├── .gitignore
 │
 └── src/
     ├── graph/
