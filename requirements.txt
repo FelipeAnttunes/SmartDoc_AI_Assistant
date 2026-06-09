@@ -1,0 +1,16 @@
+```txt
+# Interface
+streamlit>=1.35.0
+
+# LLM Framework
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langgraph>=0.2.0
+
+# Configurações
+python-dotenv>=1.0.0
+
+# Processamento de documentos
+PyMuPDF>=1.24.0
+```
